@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-13T16:09:02.978Z",
+  "generatedAt": "2026-11-21T22:30:42.112Z",
   "trainees": [
     {
       "slug": "alejandro-gallego-ortega",
@@ -1449,6 +1449,44 @@
         "linkedin": "https://www.linkedin.com/in/elliot-h-choi-946244131/"
       },
       "photo": "/images/trainees/elliot-choi-0b5a407a37.jpg"
+    },
+    {
+      "slug": "maho-sato",
+      "name": "Maho Sato",
+      "sortName": "Sato Maho",
+      "pronouns": null,
+      "role": "postdoc",
+      "title": "MD",
+      "lab": "coleman",
+      "labs": [
+        "coleman"
+      ],
+      "description": "Dr. Sato studies the relationship between ocular and systemic health using epidemiologic methods. She is particularly interested in glaucoma and in identifying systemic and clinical factors associated with glaucoma phenotypes and outcomes. She uses large clinical databases to investigate these relationships and to better understand risk factors relevant to patient care.",
+      "startDate": "2026-05-01",
+      "endDate": null,
+      "email": null,
+      "links": {
+        "orcid": "0000-0003-4334-0403"
+      },
+      "photo": "/images/trainees/maho-sato-358d9fa40d.jpg"
+    },
+    {
+      "slug": "alice-shu",
+      "name": "Alice Shu",
+      "sortName": "Shu Alice",
+      "pronouns": "she/her",
+      "role": "ugrad",
+      "title": "Undergraduate",
+      "lab": "field",
+      "labs": [
+        "field"
+      ],
+      "description": "Alice studies how ocular hypertension affects the four types of alpha retinal ganglion cells (ons, ont, offs, offt) in glaucoma. Using mouse models, she conducts experiments such as retina dissection, immunohistochemistry staining, and imaging with confocal microscopy.",
+      "startDate": "2025-12-20",
+      "endDate": "2029-06-01",
+      "email": "aliceshu@ucla.edu",
+      "links": {},
+      "photo": "/images/trainees/alice-shu-8f00fde938.jpg"
     }
   ]
 }
