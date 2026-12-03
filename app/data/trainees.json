@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-21T22:30:42.112Z",
+  "generatedAt": "2026-12-03T02:42:20.638Z",
   "trainees": [
     {
       "slug": "alejandro-gallego-ortega",
@@ -1487,6 +1487,27 @@
       "email": "aliceshu@ucla.edu",
       "links": {},
       "photo": "/images/trainees/alice-shu-8f00fde938.jpg"
+    },
+    {
+      "slug": "maxime-ruiz",
+      "name": "Maxime Ruiz",
+      "sortName": "Ruiz Maxime",
+      "pronouns": "Him",
+      "role": "postdoc",
+      "title": "Postdoctoral Scholar",
+      "lab": "deng",
+      "labs": [
+        "deng"
+      ],
+      "description": "Maxime is a biomedical scientist specializing in regenerative medicine and the translational development of advanced cell-based and extracellular vesicle (EV) therapeutics. His work focuses on developing and optimizing manufacturing processes, establishing analytical and quality control strategies, and characterizing therapeutic products to support their clinical translation. With a background in stem cell biology and cGMP manufacturing, he contributes to advancing innovative therapies from early-stage research toward clinical applications, including regulatory development and pre-IND activities.",
+      "startDate": "2018-11-01",
+      "endDate": null,
+      "email": "maxime.ruiz4@gmail.com",
+      "links": {
+        "orcid": "0000-0002-2940-1575",
+        "linkedin": "https://www.linkedin.com/in/maxime-ruiz-43559186/"
+      },
+      "photo": "/images/trainees/maxime-ruiz-d992df412d.jpg"
     }
   ]
 }
