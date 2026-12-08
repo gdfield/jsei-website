@@ -139,6 +139,7 @@ export default async function MaPage() {
             "Jules Stein Eye Institute",
           ]}
           links={[
+            { kind: "email", href: "mailto:ELMa@mednet.ucla.edu", label: "ELMa@mednet.ucla.edu" },
             { kind: "pubs", href: `https://pubmed.ncbi.nlm.nih.gov/?term=Ma+Elise%5BAuthor%5D&sort=date`, label: "Publications" },
             { kind: "orcid", href: `https://orcid.org/${FACULTY_ORCID}`, label: "ORCID" },
           ]}
