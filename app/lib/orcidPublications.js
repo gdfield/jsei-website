@@ -15,6 +15,7 @@
 
 import { orcidDate, crossrefDate, sortKey } from './pubDates';
 import { isConferenceItem, isFutureDate } from './workFilters';
+import { surnameKeys, nameEndsWithSurname, crossrefHasSurname } from './authorMatch';
 
 const MAX_AUTHORS = 6; // longer lists are shortened, keeping the investigator visible
 
@@ -50,14 +51,15 @@ async function crossref(doi) {
 export function shortenAuthors(names, surname) {
   if (names.length <= MAX_AUTHORS + 2) return names;
   const head = names.slice(0, MAX_AUTHORS);
-  const key = norm(surname);
-  const pi = key ? names.findIndex((n, i) => i >= MAX_AUTHORS && norm(n).endsWith(key)) : -1;
+  const keys = surnameKeys(surname);
+  const pi = surname ? names.findIndex((n, i) => i >= MAX_AUTHORS && nameEndsWithSurname(n, keys)) : -1;
   return pi >= 0 ? [...head, '…', names[pi], 'et al.'] : [...head, 'et al.'];
 }
 
 export async function fetchRecentPublications(orcid, limit = 10, { surname = '', exclude = [] } = {}) {
   const skip = new Set(exclude.map((d) => d.toLowerCase()));
   const key = norm(surname);
+  const keys = surnameKeys(surname);
   try {
     const summaryRes = await fetch(`https://pub.orcid.org/v3.0/${orcid}/works`, {
       headers: { Accept: 'application/json' },
@@ -119,8 +121,7 @@ export async function fetchRecentPublications(orcid, limit = 10, { surname = '',
           .map((a) => [a.given, a.family].filter(Boolean).join(' ') || a.name)
           .filter(Boolean);
         if (key && names.length > 0) {
-          const families = (msg.author || []).map((a) => norm(a.family || a.name));
-          if (!families.some((f) => f === key || f.endsWith(key) || f.startsWith(key))) return null; // not this investigator's paper
+          if (!crossrefHasSurname(msg.author, keys)) return null; // not this investigator's paper
         }
         if (names.length > 0) p.authors = names;
         if (!p.journal) p.journal = msg['container-title']?.[0] ?? '';
