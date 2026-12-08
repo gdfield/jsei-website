@@ -18,7 +18,7 @@ export const metadata = pageMeta({
   path: '/laboratories/bonnet',
   title: "Clemence Bonnet Laboratory",
   description: "Dr. Bonnet studies limbal stem cells and corneal regeneration, tear fluid biomarkers, and quantitative anterior segment imaging for corneal disease.",
-  image: "/images/faculty/empty.jpg",
+  image: "/images/faculty/Bonnet.jpg",
   imageAlt: "Dr. Clemence Bonnet",
 });
 
@@ -130,7 +130,7 @@ export default async function BonnetPage() {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <LabProfile
-          photo="/images/faculty/empty.jpg"
+          photo="/images/faculty/Bonnet.jpg"
           alt="Dr. Clemence Bonnet"
           name="Clemence Bonnet"
           titles={[

@@ -69,7 +69,7 @@
       title: "Assistant Professor",
       research: "Cornea",
       description: "Dr. Bonnet is a cornea surgeon and clinician-scientist. Her research focuses on limbal stem cell biology and in situ corneal regeneration, tear fluid biomarkers, and quantitative anterior segment imaging to diagnose, grade, and track corneal disease.",
-      profileImage: "/images/faculty/empty.jpg",
+      profileImage: "/images/faculty/Bonnet.jpg",
       pageUrl: "/laboratories/bonnet",
       researchAreas: ["Eye Surface and Lens", "Therapeutics and Regeneration", "Ocular Imaging"],
       clinicalScience: true,
