@@ -66,7 +66,9 @@ export const isoDate = (d) =>
         : undefined;
 
 // Look up CrossRef records for many DOIs with limited concurrency. Returns a
-// Map doi -> { date, type } (type is CrossRef's, e.g. "journal-article");
+// Map doi -> { date, type, authors } (type is CrossRef's, e.g. "journal-article";
+// authors are CrossRef's { given, family, name, ORCID } records, used to tell
+// which JSEI faculty are on a paper: app/lib/authorMatch.js);
 // DOIs that fail are simply absent (callers keep ORCID's date).
 export async function fetchCrossrefMeta(dois, { concurrency = 8, fetchImpl = fetch } = {}) {
   const out = new Map();
@@ -81,7 +83,8 @@ export async function fetchCrossrefMeta(dois, { concurrency = 8, fetchImpl = fet
         });
         if (!res.ok) continue;
         const data = await res.json();
-        out.set(doi, { date: crossrefDate(data?.message), type: data?.message?.type ?? '' });
+        const authors = (data?.message?.author || []).map(({ given, family, name, ORCID }) => ({ given, family, name, ORCID }));
+        out.set(doi, { date: crossrefDate(data?.message), type: data?.message?.type ?? '', authors });
       } catch {
         // keep ORCID's date
       }

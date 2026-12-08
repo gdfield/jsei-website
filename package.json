@@ -15,7 +15,8 @@
     "test:trainees": "node scripts/test-trainees.mjs",
     "sync:trainees": "node scripts/sync-trainees.mjs",
     "trainees:lab-choices": "node scripts/trainees/print-lab-choices.mjs",
-    "test:pubdates": "node scripts/test-pub-dates.mjs"
+    "test:pubdates": "node scripts/test-pub-dates.mjs",
+    "test:authors": "node scripts/test-author-match.mjs"
   },
   "dependencies": {
     "@headlessui/react": "^1.7.17",

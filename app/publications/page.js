@@ -5,6 +5,7 @@ import { facultyData } from '../data/faculty';
 import { orcidDate, fetchCrossrefMeta, sortKey, formatDate, isoDate } from '../lib/pubDates';
 import { isConferenceItem, isFutureDate } from '../lib/workFilters';
 import { pageMeta } from '../lib/seo';
+import { facultyMatcher, findFacultyAuthors, hasSurname, labNames } from '../lib/authorMatch';
 
 export const metadata = pageMeta({
   path: '/publications',
@@ -113,13 +114,35 @@ export default async function PublicationsPage() {
   // and print dates) when it has a DOI; otherwise keep the date from ORCID.
   // Conference abstracts and anything dated after today are left out
   // (app/lib/workFilters.js).
+  //
+  // Which JSEI labs a paper belongs to (app/lib/authorMatch.js):
+  //  - Faculty whose own ORCID record lists the paper, unless the publisher's
+  //    (CrossRef) author list has nobody with that surname (a work claimed on
+  //    ORCID by mistake). A paper left with no lab is dropped.
+  //  - Plus any other active faculty member found among the authors. A shared
+  //    surname is not enough: the given name (or initial) must fit too, and a
+  //    CrossRef ORCID iD, when present, must be the faculty member's own. So
+  //    "Katie Williams" no longer adds the Williams Lab.
+  //  CrossRef's structured author list is used when available; otherwise the
+  //  author names from ORCID.
+  const matchers = facultyData.filter((f) => !f.emeritus).map(facultyMatcher);
+  const matcherByName = new Map(matchers.map((m) => [m.faculty.name, m]));
   const crossref = await fetchCrossrefMeta(Array.from(pubMap.values()).map((p) => p.doi));
   const unique = Array.from(pubMap.values())
     .map((p) => {
       const meta = p.doi ? crossref.get(p.doi) : null;
       const date = meta?.date || p.date;
-      return { ...p, date, crossrefType: meta?.type ?? '', year: date ? String(date.year) : p.year };
+      const crAuthors = (meta?.authors || []).filter((a) => a.family || a.name);
+      const hasPeople = crAuthors.some((a) => a.family);
+      const owners = p._jseiAuthors.filter((name) => {
+        const m = matcherByName.get(name);
+        return !m || !hasPeople || hasSurname(crAuthors, m);
+      });
+      const coauthors = findFacultyAuthors(hasPeople ? crAuthors : p.authors, matchers).map((f) => f.name);
+      const jsei = [...new Set([...owners, ...coauthors])];
+      return { ...p, _jseiAuthors: jsei, date, crossrefType: meta?.type ?? '', year: date ? String(date.year) : p.year };
     })
+    .filter((p) => p._jseiAuthors.length > 0)
     .filter((p) => !p.date || p.date.year >= CUTOFF_YEAR)
     .filter((p) => !isConferenceItem(p) && !isFutureDate(p.date));
 
@@ -127,23 +150,8 @@ export default async function PublicationsPage() {
   // dated papers from the same month or year.
   unique.sort((a, b) => sortKey(b.date).localeCompare(sortKey(a.date)) || a.title.localeCompare(b.title));
 
-  // Build last-name lookup across ALL active faculty (not just those with ORCID)
-  // so we can detect JSEI co-authors by scanning each paper's author list
-  const facultyByLastName = {};
-  facultyData.filter((f) => !f.emeritus).forEach((f) => {
-    const lastName = f.name.split(' ').at(-1).toLowerCase();
-    facultyByLastName[lastName] = f.name;
-  });
-
-  // Augment each publication's _jseiAuthors by scanning the author strings
-  // for words that match a JSEI faculty last name
-  unique.forEach((pub) => {
-    const fromAuthors = pub.authors.flatMap((authorStr) =>
-      authorStr.split(/[\s,.\-]+/).map((w) => facultyByLastName[w.toLowerCase()]).filter(Boolean)
-    );
-    const merged = [...new Set([...pub._jseiAuthors, ...fromAuthors])];
-    pub._jseiAuthors = merged;
-  });
+  // Lab labels: surname, with a first initial when two faculty share one.
+  const labLabel = labNames(facultyData.filter((f) => !f.emeritus));
 
   const TYPE_LABELS = {
     preprint: 'Preprint',
@@ -197,7 +205,7 @@ export default async function PublicationsPage() {
                       {/* Left: JSEI lab(s) */}
                       <div className="shrink-0 sm:w-44 sm:border-r sm:border-mist sm:pr-6">
                         {(() => {
-                          const lastNames = pub._jseiAuthors.map((n) => n.split(' ').at(-1));
+                          const lastNames = pub._jseiAuthors.map((n) => labLabel.get(n) ?? n.split(' ').at(-1));
                           const label = lastNames.length === 1
                             ? `${lastNames[0]} Lab`
                             : `${lastNames.slice(0, -1).join(', ')} and ${lastNames.at(-1)} Labs`;
