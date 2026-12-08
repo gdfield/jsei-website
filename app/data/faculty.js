@@ -65,6 +65,18 @@
       emeritus: true
     },
     {
+      name: "Clemence Bonnet",
+      title: "Assistant Professor",
+      research: "Cornea",
+      description: "Dr. Bonnet is a cornea surgeon and clinician-scientist. Her research focuses on limbal stem cell biology and in situ corneal regeneration, tear fluid biomarkers, and quantitative anterior segment imaging to diagnose, grade, and track corneal disease.",
+      profileImage: "/images/faculty/empty.jpg",
+      pageUrl: "/laboratories/bonnet",
+      researchAreas: ["Eye Surface and Lens", "Therapeutics and Regeneration", "Ocular Imaging"],
+      clinicalScience: true,
+      orcid: "0000-0003-1732-7643",
+      nihName: { lastName: "Bonnet", firstName: "Clemence" }
+    },
+    {
       name: "Anne Coleman",
       title: "Professor and Director",
       research: "Public Health and Clinical Research in Ophthalmology",
@@ -185,6 +197,18 @@
       pageUrl: "/laboratories/hubbell/",
       researchAreas: ["Retinal Biology"],
       emeritus: true
+    },
+    {
+      name: "Elise Ma",
+      title: "Assistant Professor",
+      research: "Cornea Neuroscience",
+      description: "Dr. Ma's Cornea Neuroscience Laboratory studies corneal nerve injury and regeneration. Her work combines human iPSC-derived sensory neurons, injury models, and clinical imaging after surgical neurotization to develop new therapies for neurotrophic keratopathy.",
+      profileImage: "/images/faculty/eMa.jpg",
+      pageUrl: "/laboratories/ma",
+      researchAreas: ["Eye Surface and Lens", "Therapeutics and Regeneration", "Ocular Imaging"],
+      clinicalScience: true,
+      orcid: "0000-0003-4662-2262",
+      nihName: { lastName: "Ma", firstName: "Elise" }
     },
     {
       name: "Kouros Nouri-Mahdavi",
