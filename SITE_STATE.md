@@ -79,7 +79,7 @@ Source of truth for listings: `app/data/faculty.js` (29 entries). Fields: `name`
 | Faculty | Title | Research | Lab URL | ORCID |
 |---|---|---|---|---|
 | Gordon Fain | Professor | Photoreceptor Physiology | /laboratories/fain | yes |
-| Greg D. Field | Associate Professor In-Residence | Retinal Circuits and Vision | /laboratories/field | yes |
+| Greg D. Field | Professor In-Residence | Retinal Circuits and Vision | /laboratories/field | yes |
 | Michael J Gilhooley | Assistant Professor in Residence | Optic Neuropathies and Circadian Biology | /laboratories/gilhooley | yes (also in Clinical) |
 | Yi-Rong Peng | Assistant Professor In-Residence | Visual System Development and Degeneration | /laboratories/peng | yes |
 | Roxana A. Radu | Associate Professor In-Residence | Retina Biochemistry and Disease Modeling | /laboratories/radu | yes |

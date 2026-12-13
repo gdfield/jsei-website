@@ -28,7 +28,7 @@ export default async function FieldPage() {
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Greg D. Field",
-  "jobTitle": "Associate Professor",
+  "jobTitle": "Professor",
   "affiliation": {
     "@type": "ResearchOrganization",
     "name": "Jules Stein Eye Institute",
@@ -68,7 +68,7 @@ export default async function FieldPage() {
           alt="Dr. Greg D. Field"
           name="Greg D. Field, Ph.D."
           titles={[
-            "Associate Professor",
+            "Professor",
             "Fran and Ray Stark Chair of Ophthalmology",
             "Department of Ophthalmology",
             "Assistant Director of Research",

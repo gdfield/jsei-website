@@ -133,7 +133,7 @@
     },
     {
       name: "Greg D. Field",
-      title: "Associate Professor In-Residence",
+      title: "Professor In-Residence",
       research: "Retinal Circuits and Vision",
       description: "Dr. Field's laboratory focuses on understanding how neural circuits in the retina process visual information. His work combines electrophysiology, imaging, and computational approaches to decode the neural basis of vision at the cellular level.",
       profileImage: "/images/faculty/field.jpg",
