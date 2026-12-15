@@ -70,7 +70,7 @@ export default async function GilhooleyPage() {
           alt="Dr. Michael Gilhooley"
           name="Michael J Gilhooley MD PhD"
           titles={[
-            "Assistant Professor in Residence",
+            "Assistant Professor",
             "Jules Stein Eye Institute",
             "University of California, Los Angeles",
           ]}

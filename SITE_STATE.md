@@ -79,17 +79,17 @@ Source of truth for listings: `app/data/faculty.js` (29 entries). Fields: `name`
 | Faculty | Title | Research | Lab URL | ORCID |
 |---|---|---|---|---|
 | Gordon Fain | Professor | Photoreceptor Physiology | /laboratories/fain | yes |
-| Greg D. Field | Professor In-Residence | Retinal Circuits and Vision | /laboratories/field | yes |
-| Michael J Gilhooley | Assistant Professor in Residence | Optic Neuropathies and Circadian Biology | /laboratories/gilhooley | yes (also in Clinical) |
-| Yi-Rong Peng | Assistant Professor In-Residence | Visual System Development and Degeneration | /laboratories/peng | yes |
-| Roxana A. Radu | Associate Professor In-Residence | Retina Biochemistry and Disease Modeling | /laboratories/radu | yes |
+| Greg D. Field | Professor | Retinal Circuits and Vision | /laboratories/field | yes |
+| Michael J Gilhooley | Assistant Professor | Optic Neuropathies and Circadian Biology | /laboratories/gilhooley | yes (also in Clinical) |
+| Yi-Rong Peng | Assistant Professor | Visual System Development and Degeneration | /laboratories/peng | yes |
+| Roxana A. Radu | Associate Professor | Retina Biochemistry and Disease Modeling | /laboratories/radu | yes |
 | Alapakkam Sampath | Professor | Phototransduction and Synaptic Transmission | /laboratories/sampath | yes |
 | Hui Sun | Professor | Chemical Biology of Novel Membrane Receptors | /laboratories/sun | yes |
 | Gabriel Travis | Professor | Photoreceptor Biochemistry | /laboratories/travis | yes |
-| David Williams | Professor In-Residence | Retinal Cell Biology | /laboratories/williams | yes |
-| Xian-Jie Yang | Professor In-Residence | Retinal Development and Gene Therapy | /laboratories/yang | yes |
-| Jie J. Zheng | Professor In-Residence | Therapeutic Development and AI-Powered Analysis in Vision Research | /laboratories/zhang | yes |
-| Joel Zylberberg | Associate Professor In-Residence | Computational Neuroscience and Vision | /laboratories/zylberberg | yes |
+| David Williams | Professor | Retinal Cell Biology | /laboratories/williams | yes |
+| Xian-Jie Yang | Professor | Retinal Development and Gene Therapy | /laboratories/yang | yes |
+| Jie J. Zheng | Professor | Therapeutic Development and AI-Powered Analysis in Vision Research | /laboratories/zhang | yes |
+| Joel Zylberberg | Associate Professor | Computational Neuroscience and Vision | /laboratories/zylberberg | yes |
 
 ### Clinical Science Laboratories (13)
 

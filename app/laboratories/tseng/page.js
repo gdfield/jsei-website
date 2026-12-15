@@ -111,7 +111,7 @@ export default function FieldPage() {
           ]}
         >
             <p className="text-ink-soft">
-            Dr. Tseng is an Assistant Professor in Residence in the UCLA Department of Ophthalmology. 
+            Dr. Tseng is an Assistant Professor in the UCLA Department of Ophthalmology. 
             Her goal is to become an independent clinician-scientist focused on improving the quality 
             of glaucoma care in the United States. Specifically, Dr. Tseng focuses on leveraging data 
             to develop deeper understanding of individual and structural-level factors that influence

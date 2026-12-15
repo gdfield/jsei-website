@@ -133,7 +133,7 @@
     },
     {
       name: "Greg D. Field",
-      title: "Professor In-Residence",
+      title: "Professor",
       research: "Retinal Circuits and Vision",
       description: "Dr. Field's laboratory focuses on understanding how neural circuits in the retina process visual information. His work combines electrophysiology, imaging, and computational approaches to decode the neural basis of vision at the cellular level.",
       profileImage: "/images/faculty/field.jpg",
@@ -145,7 +145,7 @@
     },
     {
       name: "Michael J Gilhooley",
-      title: "Assistant Professor in Residence",
+      title: "Assistant Professor",
       research: "Optic Neuropathies and Circadian Biology",
       description: "Dr. Gilhooley's laboratory focuses on intrinsically photosensitive retinal ganglion cells (ipRGCs) in the context of mitochondrial optic neuropathies such as Leber Hereditary Optic Neuropathy (LHON) and Dominant Optic Atrophy (DOA / OPA1). He aims to uncover why ipRGCs are selectively spared in these diseases with the goal of harnessing this resilience to develop neuroprotective therapies.",
       profileImage: "/images/faculty/gilhooley.jpg",
@@ -233,7 +233,7 @@
     },
     {
       name: "Yi-Rong Peng",
-      title: "Assistant Professor In-Residence",
+      title: "Assistant Professor",
       research: "Visual System Development and Degeneration ",
       description: "Dr. Peng investigates the cellular and molecular mechanisms that underly the formation and degeneration of the visual system. Her research uses multi-omics and bioinformatics tools to uncover the genetic basis of neural circuit development and degeneration.",
       profileImage: "/images/faculty/peng.jpg",
@@ -245,7 +245,7 @@
     },
     {
       name: "Roxana A. Radu",
-      title: "Associate Professor In-Residence",
+      title: "Associate Professor",
       research: "Retina Biochemistry and Disease Modeling",
       description: "Dr. Radu's research investigates retinal degenerative diseases by exploring the retinal pigment epithelium (RPE), a crucial cell layer supporting photoreceptors. Using advanced genetic, biochemical, and cell biological approaches, including induced pluripotent stem cells and mouse models, the laboratory examines molecular mechanisms driving RPE-photoreceptor dysfunction, with the goal of developing potential therapeutic interventions.",
       profileImage: "/images/faculty/radu.jpg",
@@ -325,7 +325,7 @@
     },
     {
       name: "David Williams",
-      title: "Professor In-Residence",
+      title: "Professor",
       research: "Retinal Cell Biology",
       description: "The Williams laboratory studies dynamic cellular events in photoreceptor and RPE cells, with the aim of understanding basic cellular functions within these highly specialized cells, as well as the underlying processes in retinal degenerations.",
       profileImage: "/images/faculty/williams.jpg",
@@ -337,7 +337,7 @@
     },
     {
       name: "Xian-Jie Yang",
-      title: "Professor In-Residence",
+      title: "Professor",
       research: "Retinal Development and Gene Therapy",
       description: "Dr. Yang studies retinal development and repair using molecular genetic approaches. Her research provides insight on cellular signaling mechanism involved in neuroprotection in retinal degenerative diseases. She also uses human stem cell-derived retinal organoids and neurons to model optic neuropathies and develop therapy.",
       profileImage: "/images/faculty/yang.png",
@@ -349,7 +349,7 @@
     },
     {
       name: "Jie J. Zheng",
-      title: "Professor In-Residence",
+      title: "Professor",
       research: "Therapeutic Development and AI-Powered Analysis in Vision Research",
       description: "Dr. Zheng’s research combines chemical biology, cell biology, computational biology, systems pharmacology, and drug discovery to develop innovative therapies for ophthalmic diseases. Leveraging their multidisciplinary expertise, his laboratory focuses on translating research into novel treatments for glaucoma, retinal diseases, and corneal disorders. Additionally, they employ AI-driven protein-protein interaction analysis to investigate the mechanisms underlying different inherited retinal diseases.",
       profileImage: "/images/faculty/zhang.jpg",
@@ -361,7 +361,7 @@
     },
     {
       name: "Joel Zylberberg",
-      title: "Associate Professor In-Residence",
+      title: "Associate Professor",
       research: "Computational Neuroscience and Vision",
       description: "Dr. Zylberberg's research combines theoretical and computational approaches to understand how neural circuits process visual information. His work focuses on developing mathematical models of visual processing and applying machine learning to analyze neural data.",
       profileImage: "/images/faculty/zylberberg.jpg",
